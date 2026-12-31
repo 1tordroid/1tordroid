@@ -2,7 +2,7 @@
   <a href="https://tordroid.com/"><img src="banner.webp" width="100%" alt="tordroid.com: free apps and games for your phone and TV. Docalto, Droid Stream, OmniTor, Tether Stealth, Dialer Port, CleanYourTV, Remote Mapper, Tordroid Plus, Quakeaway and Playnival, each with a real screen."></a>
 </p>
 
-Independent Android studio from India (Universal Labs). Focused apps for phones, tablets and TV: no trackers, no ads today, and one developer who answers on Telegram.
+Independent Android studio from India (Universal Labs). Focused apps for phones, tablets and TV: no trackers, and one developer who answers on Telegram.
 
 **Website:** [tordroid.com](https://tordroid.com) · **Telegram:** [t.me/Tordroid_admin](https://t.me/Tordroid_admin)
 
