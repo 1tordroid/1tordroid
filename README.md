@@ -27,7 +27,7 @@ Independent Android studio from India (Universal Labs). Focused apps for phones,
 | **Quakeaway** | The city falls behind you, and you drive out. Closed test on Google Play. | [Join the test](https://games.tordroid.com/games/quakeaway/) · [Repo](https://github.com/1tordroid/Quakeaway-Releases) |
 | **Playnival** | 23 mini games in one app, without internet. Closed test on Google Play. | [Join the test](https://games.tordroid.com/games/playnival/) |
 
-More quick games in the browser and for Android: [games.tordroid.com](https://games.tordroid.com/)
+More quick games: [games.tordroid.com](https://games.tordroid.com/)
 
 <sub>App names, film posters and logos in the picture belong to their owners.</sub>
 
